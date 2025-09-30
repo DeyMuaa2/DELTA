@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Descarga Delta Actualizado</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#06b6d4;
+      --text:#e6eef8;
+    }
+    html,body{
+      height:100%;
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #071226 0%, #0f1724 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+    .wrap{
+      min-height:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      box-sizing:border-box;
+    }
+    .card{
+      width:100%;
+      max-width:720px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+      border-radius:16px;
+      padding:48px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      text-align:center;
+      border: 1px solid rgba(255,255,255,0.04);
+    }
+    h1{
+      margin:0 0 20px;
+      font-size:28px;
+      letter-spacing:0.2px;
+    }
+    p.lead{
+      margin:0 0 28px;
+      color:#cfe7f6;
+      opacity:0.9;
+    }
+    .btn{
+      display:inline-block;
+      padding:14px 28px;
+      font-size:16px;
+      font-weight:600;
+      border-radius:12px;
+      background:linear-gradient(90deg, var(--accent), #7c3aed);
+      color:#042027;
+      text-decoration:none;
+      border:none;
+      cursor:pointer;
+      box-shadow: 0 8px 20px rgba(6, 182, 212, 0.12), inset 0 -2px 0 rgba(0,0,0,0.12);
+      transition: transform 150ms ease, box-shadow 150ms ease;
+    }
+    .btn:active{ transform: translateY(1px); }
+    .btn:focus{ outline: 3px solid rgba(6,182,212,0.18); outline-offset:4px; }
+
+    /* Responsive */
+    @media (max-width:480px){
+      .card{ padding:28px; border-radius:12px; }
+      h1{ font-size:20px;}
+      .btn{ width:100%; padding:14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-labelledby="title">
+      <h1 id="title">Descarga Delta actualizado</h1>
+      <p class="lead">Haz clic en el botón para abrir la descarga.</p>
+
+      <!-- Botón que abre el enlace en una nueva pestaña -->
+      <button
+        class="btn"
+        id="downloadBtn"
+        aria-label="Descargar Delta - abrir enlace en nueva pestaña"
+        onclick="window.open('https://www.roblox.com/share?code=6e40699f64de7c48bf90e23ec345d93e&type=Server','_blank','noopener')"
+      >
+        Descargar
+      </button>
+    </div>
+  </div>
+</body>
+</html>
